@@ -1,0 +1,20 @@
+.vid{position:relative;background:#23282d center/cover no-repeat;border-radius:.8rem;overflow:hidden;margin:0 auto;display:grid;place-items:center;box-shadow:0 .4rem 1.6rem #0003}
+.vid.v{height:32.5rem;aspect-ratio:9/16}.vid.h{width:100%;max-width:50rem;aspect-ratio:16/9}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid button{position:absolute;inset:0;width:100%;display:grid;place-items:center;align-content:center;gap:.8rem;background:#23282d73;color:#fff;font-weight:800;font-size:1.3rem;text-align:center;padding:1rem}
+.vid button svg{width:5.4rem;height:5.4rem;padding:1.3rem;border-radius:50%;background:var(--r);fill:#fff;transition:.2s}.vid button:hover svg{transform:scale(1.1)}
+.dia{width:100%;height:auto;max-height:19rem;background:#eaf4f7;border-radius:.6rem;overflow:hidden}.dia [data-e]{transition:opacity .5s}.dia text{font:800 15px "Alegreya Sans","Segoe UI",sans-serif;fill:#23282d}
+.dia .fx{stroke-dasharray:9 7;animation:fx 1s linear infinite;fill:none;stroke-width:4;stroke-linecap:round}@keyframes fx{to{stroke-dashoffset:-16}}
+.dia .gi{animation:gi 1.6s ease-in infinite}@keyframes gi{from{transform:translateY(-6px);opacity:0}40%{opacity:1}to{transform:translateY(14px);opacity:0}}
+.ord{display:grid;gap:.6rem}.ord button{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:.9rem;align-items:center;padding:.6rem .9rem;background:var(--soft);border-radius:.5rem;font-weight:700;min-height:3.1rem;transition:.25s}.ord i{width:2.3rem;height:2.3rem;border-radius:50%;background:#fff;border:.1875rem dashed #7b858a;display:grid;place-items:center;font-style:normal;font-weight:900}.ord .ok{background:var(--g);color:#fff}.ord .ok i{border:0;color:var(--k)}
+.est b{font-size:3.4rem;font-weight:900;font-style:italic;line-height:1}
+.leg{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-weight:800;font-size:1rem}.leg span::before{content:"";display:inline-block;width:.9rem;height:.9rem;border-radius:50%;background:var(--q);margin-right:.4rem;vertical-align:-.08rem}
+.sem small{font-size:.95rem;line-height:1.25}.gen2{font-size:1.25rem}
+.T>.m{justify-content:center}.pane.wi .il{max-height:14rem}.cards.q4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gl.g2{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.three .fl,.two .fl{min-height:8.4rem}
+#capa h1{text-wrap:balance}#capa .txt{width:50%}
+@media(max-aspect-ratio:6/5){.vid.v{height:min(66vh,34rem)}.gl.g2{grid-template-columns:minmax(0,1fr)}.cards.q4{grid-template-columns:repeat(2,minmax(0,1fr))}#capa .txt{width:100%}}
+:root{--gota:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 17'%3E%3Cpath d='M5 1C8 7 9.5 9 9.5 11.500a4.500 4.500 0 0 1-9 0C.5 9 2 7 5 1z'/%3E%3C/svg%3E");--bola:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 17'%3E%3Ccircle cx='5' cy='8.500' r='4.600'/%3E%3C/svg%3E")}
+@media(min-aspect-ratio:6/5){.L.rev .m{padding-left:3.4rem}.T .m,.T>.p{padding-left:3.4rem;padding-right:3.4rem}.T .pane p{font-size:1.4rem}.T .note .pane p{font-size:1.25rem}.T .note .pane.wi .il{max-height:9.5rem}.pane.wi{min-height:14rem}.note .pane.wi{min-height:9.5rem}}
+.cards.q4~.wi .il{max-height:7rem}.gc b{font-size:1.15rem}.cards.q4 .gc{padding:.8rem;gap:.5rem}.T .m:has(.cards.q4){gap:.8rem;padding-block:1.2rem}
+.op .t p.src{font-size:.95rem}
