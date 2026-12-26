@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Professor Lobão</title>
-<meta name="claude:search" content="Site do Professor Lobão (+GEO) que reúne projetos publicados no GitHub: aulas interativas, formação docente, ferramentas e páginas. A pessoa filtra por tipo e abre cada repositório. Visual amarelo e azul-marinho, com avatar e um globo pontilhado que gira. Portfólio, página de links.">
+<meta name="claude:search" content="Site do Professor Lobão (+GEO) que reúne os projetos dele: aulas interativas, formação docente, ferramentas e páginas. A pessoa filtra por tipo e abre cada projeto direto no navegador. Visual amarelo e azul-marinho, com avatar e um globo pontilhado que gira. Portfólio, página de links.">
 <meta name="description" content="Aulas interativas, ferramentas de IA e sites do Professor Lobão, reunidos num só lugar.">
 <link rel="icon" href="img/avatar-busto.webp">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap">
@@ -62,29 +62,28 @@ footer .btn{background:var(--yel);color:var(--navy)}footer .btn:hover{background
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header class="hero"><div class="w">
-<div class="top"><a class="logo" href="#"><img src="img/logo.webp" alt="+GEO"></a><nav><a href="#projetos">Projetos</a><a href="https://github.com/lobaounifan-a11y">GitHub</a></nav></div>
+<div class="top"><a class="logo" href="#"><img src="img/logo.webp" alt="+GEO"></a><nav><a href="#projetos">Projetos</a></nav></div>
 <div class="in"><div class="txt"><h1>Aulas, ferramentas e sites do Professor Lobão</h1>
-<p>Geografia, concursos e inteligência artificial na educação. Os projetos publicados no GitHub, reunidos aqui.</p>
+<p>Geografia, concursos e inteligência artificial na educação. Veja o que estou criando: é só escolher e abrir.</p>
 <a class="btn" href="#projetos">Ver os projetos</a></div>
 <div class="fig"><canvas id="globe" role="img" aria-label="Globo pontilhado mostrando os continentes"></canvas><img src="img/avatar.webp" alt="Ilustração do Professor Lobão de braços cruzados"></div></div>
 </div></header>
 <main class="pro w" id="projetos"><div class="hd"><h2>Projetos</h2><div class="fl" id="filtros" role="group" aria-label="Filtrar projetos"></div></div>
-<ul id="list"></ul><noscript><a href="https://github.com/lobaounifan-a11y?tab=repositories">Ver os repositórios no GitHub</a></noscript></main>
-<footer><div class="w"><img src="img/avatar-busto.webp" alt=""><p><b>Professor Lobão</b><br>Canal +GEO</p><a class="btn" href="https://github.com/lobaounifan-a11y?tab=repositories">Todos os repositórios</a></div></footer>
+<ul id="list"></ul><noscript>Ative o JavaScript para ver os projetos.</noscript></main>
+<footer><div class="w"><img src="img/avatar-busto.webp" alt=""><p><b>Professor Lobão</b><br>Canal +GEO</p><a class="btn" href="#projetos">Ver os projetos</a></div></footer>
 <script>
 /* PROJETOS: para incluir um novo, copie um bloco. O primeiro aparece em destaque.
-   repo = nome do repositório no GitHub; img = capa em img/ (deixe '' se não houver);
-   site = endereço publicado (opcional): se preenchido, o link abre o site em vez do repositório. */
+   img = capa em img/; site = endereço do projeto no ar (nunca o código no GitHub); botao = texto do link. */
 const PROJETOS=[
- {t:'O mundo que a tecnologia desenha',tipo:'Aulas',repo:'previsoes-tecnologicas-para-educacao-e-trabalho',img:'prev.webp',site:'',d:'Aula interativa sobre o futuro da educação e do trabalho na era da inteligência artificial, com superquiz de 10 questões.'},
- {t:'Aparecida de Goiânia para concursos',tipo:'Aulas',repo:'aparecida-concurso',img:'apar.webp',site:'',d:'Vídeo, slides, e-book gratuito e simulado sobre a história, a geografia e as atualidades da cidade.'},
- {t:'O Superprofessor',tipo:'Formação docente',repo:'Ia-na-educa-o-',img:'ia.webp',site:'',d:'Formação de 3 horas sobre IA na educação: 50 slides com quiz, jogos e prompts prontos para copiar.'},
- {t:'Gerador de prompts',tipo:'Ferramentas',repo:'Gerador-de-prompts-',img:'ger.webp',site:'',d:'O professor escolhe o que quer criar e recebe o pedido pronto para colar no ChatGPT. Acesso com senha.'},
- {t:'Curso de IA na educação',tipo:'Sites',repo:'LAND-PAGE-DO-CURSO-',img:'land.webp',site:'',d:'Página do curso online para criar planos de aula, provas, adaptações, slides e jogos com IA.'}
+ {t:'O mundo que a tecnologia desenha',tipo:'Aulas',img:'prev.webp',site:'https://lobaounifan-a11y.github.io/previsoes-tecnologicas-para-educacao-e-trabalho/',botao:'Abrir a aula',d:'Aula interativa sobre o futuro da educação e do trabalho na era da inteligência artificial, com superquiz de 10 questões.'},
+ {t:'Aparecida de Goiânia para concursos',tipo:'Aulas',img:'apar.webp',site:'https://lobaounifan-a11y.github.io/aparecida-concurso/',botao:'Abrir a aula',d:'Vídeo, slides, e-book gratuito e simulado sobre a história, a geografia e as atualidades da cidade.'},
+ {t:'O Superprofessor',tipo:'Formação docente',img:'ia.webp',site:'https://lobaounifan-a11y.github.io/Ia-na-educa-o-/',botao:'Ver a apresentação',d:'Formação de 3 horas sobre IA na educação: 50 slides com quiz, jogos e prompts prontos para copiar.'},
+ {t:'Gerador de prompts',tipo:'Ferramentas',img:'ger.webp',site:'https://lobaounifan-a11y.github.io/Gerador-de-prompts-/GERADOR_DE_PROMPTS_DO_PROFESSOR_LOBAO.html',botao:'Usar o gerador',d:'O professor escolhe o que quer criar e recebe o pedido pronto para colar no ChatGPT. Acesso com senha.'},
+ {t:'Curso de IA na educação',tipo:'Sites',img:'land.webp',site:'https://lobaounifan-a11y.github.io/LAND-PAGE-DO-CURSO-/Professor_Lobao_Landing_Page_CHECKOUT%20(1).html',botao:'Conhecer o curso',d:'Página do curso online para criar planos de aula, provas, adaptações, slides e jogos com IA.'}
 ];
 {
-const $=i=>document.getElementById(i),G='https://github.com/lobaounifan-a11y/';
-$('list').innerHTML=PROJETOS.map((p,i)=>`<li class="${i?'':'big'}" data-k="${p.tipo}"><div class="shot">${p.img?`<img src="img/${p.img}" alt="" ${i>2?'loading="lazy"':''}>`:'<div class="none">Em preparação</div>'}</div><div class="bd"><small>${p.tipo}</small><h3>${p.t}</h3><p>${p.d}</p><a href="${p.site||G+p.repo}" aria-label="${p.site?'Abrir o site':'Abrir no GitHub'}: ${p.t}">${p.site?'Abrir o site':'Abrir no GitHub'}</a></div></li>`).join('');
+const $=i=>document.getElementById(i);
+$('list').innerHTML=PROJETOS.map((p,i)=>`<li class="${i?'':'big'}" data-k="${p.tipo}"><div class="shot">${p.img?`<img src="img/${p.img}" alt="" ${i>2?'loading="lazy"':''}>`:'<div class="none">Em preparação</div>'}</div><div class="bd"><small>${p.tipo}</small><h3>${p.t}</h3><p>${p.d}</p><a href="${p.site}" aria-label="${p.botao}: ${p.t}">${p.botao}</a></div></li>`).join('');
 const ks=['Todos',...new Set(PROJETOS.map(p=>p.tipo))];
 $('filtros').innerHTML=ks.map((k,i)=>`<button type="button" aria-pressed="${!i}">${k}</button>`).join('');
 $('filtros').onclick=e=>{const b=e.target.closest('button');if(!b)return;
