@@ -3,6 +3,7 @@ module.exports={t:'Terras raras: o barro que vale bilhões',sub:'Minaçu, em Goi
 pts:[[-48.2,-13.5],[110,33],[-98,39],[18.4,59.4],[-39.2,-17.7]],
 voto:{q:'O que o Brasil deveria fazer com as terras raras?',o:[['Exportar o concentrado agora','Exportar agora','container-ship'],['Só vender depois de transformar aqui','Transformar aqui','factory'],['Deixar no chão e proteger a área','Deixar no chão','nature']]},
 cap:[['O lugar','Uma cidade no noticiário','current-location'],['Os elementos','O fermento da tecnologia','science'],['O barro','Quando a rocha vira argila','raining'],['A disputa','Quem extrai, quem transforma','world'],['Escolhas','Água, lei e futuro','both-sides']],
+vid:{id:'jnKjIca6Gu8',p:'O Lobinho e o Velho Rocha contam a notícia de Minaçu. Repare: o que o Brasil vende e o que compra de volta?'},
 s:[
 [{h:'Uma cidade de 26 mil habitantes no meio de duas potências',p:'Minaçu fica no norte de Goiás. O motivo da disputa está no barro.',src:'estimativa de população de 2026, divulgada pelo Portal 6',d:'Pergunte quem já ouviu falar de Minaçu.'},
 {k:'rv',h:'A notícia',ft:'minacu',p:'O que aconteceu em 2026.',t:'Que negócio colocou Minaçu nas manchetes?',b:'Abrir a notícia',r:'A americana USA Rare Earth anunciou em abril, por cerca de US$ 2,8 bilhões, a compra da mineradora Serra Verde. O negócio foi concluído em setembro.',src:'USA Rare Earth (documentos à SEC) e CNN Brasil',d:'Separe anúncio de conclusão: são datas diferentes.'},
