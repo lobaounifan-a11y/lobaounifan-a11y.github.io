@@ -19,6 +19,7 @@ p{margin:0}
 :focus-visible{outline:3px solid #1e6fd9;outline-offset:3px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--navy);color:#fff}
 .btn:hover{background:#1c3170}
+.bts{display:flex;flex-wrap:wrap;gap:10px}.btn.geo{background:#fff;color:var(--navy)}.btn.geo:hover{background:#e8eefc}
 .hero{background:var(--yel);color:var(--navy);overflow:hidden}
 .top{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding-block:16px}
 .top img{height:38px;width:auto}
@@ -62,18 +63,18 @@ footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
 footer img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;background:var(--yel)}
 footer p{flex:1 1 240px}
 footer .btn{background:var(--yel);color:var(--navy)}footer .btn:hover{background:#ffd354}
-@media(max-width:640px){.in{grid-template-columns:minmax(0,1fr)}.txt{padding:12px 0 0}.list,.list li:only-child{grid-template-columns:minmax(0,1fr)}.top{padding-bottom:4px}.top nav{margin:0 -16px;padding-inline:4px;width:calc(100% + 32px);overflow-x:auto}.fig{height:335px}}
+@media(max-width:640px){.bts .btn{padding:0 16px}.in{grid-template-columns:minmax(0,1fr)}.txt{padding:12px 0 0}.list,.list li:only-child{grid-template-columns:minmax(0,1fr)}.top{padding-bottom:4px}.top nav{margin:0 -16px;padding-inline:4px;width:calc(100% + 32px);overflow-x:auto}.fig{height:335px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header class="hero"><div class="w">
 <div class="top"><a class="logo" href="#"><img src="img/logo.webp?v=2" alt="+GEO"></a><nav id="menu" aria-label="Seções"></nav></div>
 <div class="in"><div class="txt"><h1>Aulas, ferramentas e sites do Professor Lobão</h1>
 <p>Geografia, concursos e inteligência artificial na educação. Veja o que estou criando: é só escolher e abrir.</p>
-<a class="btn" href="#projetos">Ver os projetos</a></div>
+<div class="bts"><a class="btn" href="#projetos">Ver os projetos</a><a class="btn geo" href="https://lobaounifan-a11y.github.io/mais-geo/">Site do Mais Geo</a></div></div>
 <div class="fig"><canvas id="globe" role="img" aria-label="Globo pontilhado mostrando os continentes"></canvas><img src="img/avatar.webp" alt="Ilustração do Professor Lobão de braços cruzados"></div></div>
 </div></header>
 <main id="projetos"><noscript>Ative o JavaScript para ver os projetos.</noscript></main>
-<footer><div class="w"><img src="img/avatar-busto.webp" alt=""><p><b>Professor Lobão</b><br>Canal +GEO</p><a class="btn" href="#projetos">Ver os projetos</a></div></footer>
+<footer><div class="w"><img src="img/avatar-busto.webp" alt=""><p><b>Professor Lobão</b><br>Canal +GEO</p><a class="btn" href="https://lobaounifan-a11y.github.io/mais-geo/">Site do Mais Geo</a></div></footer>
 <dialog id="video" aria-labelledby="vt"><div class="vh"><h2 id="vt"></h2><button id="fechar" type="button">Fechar</button></div><div id="quadro"></div><a id="yt" target="_blank" rel="noopener">Assistir no YouTube</a></dialog>
 <script>
 /* PROJETOS: para incluir um novo, copie um bloco. Em "s" vai o id da seção (lista SECOES).
@@ -111,7 +112,7 @@ const PROJETOS=[
 const $=i=>document.getElementById(i);
 const card=p=>`<li><div class="shot"><img src="img/${p.img}" alt=""></div><div class="bd"><h3>${p.t}</h3><p>${p.d}</p><a href="${p.site}" aria-label="${p.botao}: ${p.t}">${p.botao}</a>${p.video?`<button class="vb" type="button" data-v="${p.video}" data-l="${p.largo||''}" data-t="${p.t}" aria-label="Ver o vídeo: ${p.t}">Ver o vídeo</button>`:''}</div></li>`;
 $('projetos').innerHTML=SECOES.map(s=>{const l=PROJETOS.filter(p=>p.s===s.id);return `<section class="sec" id="${s.id}"><div class="w"><div class="hd"${l.length?'':' style="margin:0"'}><h2>${s.t}</h2><p>${s.d}</p></div>${l.length?`<ul class="list">${l.map(card).join('')}</ul>`:''}</div></section>`}).join('');
-$('menu').innerHTML=SECOES.map(s=>`<a href="#${s.id}">${s.t}</a>`).join('');
+$('menu').innerHTML='<a href="https://lobaounifan-a11y.github.io/mais-geo/">Mais Geo</a>'+SECOES.map(s=>`<a href="#${s.id}">${s.t}</a>`).join('');
 const V=$('video'),qd=$('quadro');
 $('projetos').onclick=e=>{const b=e.target.closest('.vb');if(!b)return;V.className=b.dataset.l?'largo':'';$('vt').textContent=b.dataset.t;$('yt').href='https://www.youtube.com/watch?v='+b.dataset.v;
  qd.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}?autoplay=1&rel=0&playsinline=1" title="Vídeo: ${b.dataset.t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;V.showModal()};
