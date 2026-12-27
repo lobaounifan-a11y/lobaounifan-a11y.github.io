@@ -3,6 +3,7 @@ module.exports={t:'Cuba no escuro: o embargo explicado',sub:'Uma ilha a 150 km d
 pts:[[-79.5,22],[-98,39],[-66.9,10.5],[37.6,55.7],[-75.15,19.95]],
 voto:{q:'O que deveria acontecer com o embargo a Cuba?',o:[['Acabar já','Acabar já','handshake-deal'],['Continuar como está','Continuar','judge'],['Acabar aos poucos, com negociação','Aos poucos','both-sides']]},
 cap:[['O lugar','Uma ilha no caminho','adventure-map'],['A regra','Embargo e bloqueio','warning'],['A história','Da revolução aos mísseis','open-book'],['A energia','Quando o navio não chega','electricity'],['O debate','Dois lados e muitos números','both-sides']],
+vid:{id:'kvFZm_3o4xA',p:'O Lobinho e o Velho Rocha explicam por que Cuba está no escuro. Repare: qual é a diferença entre embargo e bloqueio?'},
 s:[
 [{h:'Uma ilha pequena no meio de uma disputa grande',p:'Cuba fica a cerca de 150 km da Flórida e passou 2026 quase sem petróleo.',src:NB+' e '+WL,d:'Pergunte o que a turma já ouviu sobre Cuba. Anote sem corrigir ainda.'},
 {k:'rv',h:'A notícia',ft:'havana',p:'O que já aconteceu e o que ainda não aconteceu.',t:'Por que Cuba voltou às manchetes no Natal de 2026?',b:'Abrir a notícia',r:'Um navio americano foi visto perto da costa, e o presidente Trump disse que avalia uma ação militar. Cuba diz que quer diálogo, mas que vai se defender. Até 27 de dezembro, não houve ataque.',src:NB+', e '+AJ,d:'Avaliar não é decidir. Confira as notícias do dia antes da aula: esta situação muda rápido.'},
