@@ -1,6 +1,7 @@
 const M=JSON.parse(require('fs').readFileSync(__dirname+'/../mapa-goias.json')),IB='IBGE, estimativa de 2026',CE='IBGE, Censo 2022',CA='cálculo com dados do IBGE',GO='Governo de Goiás, bacia do rio Meia Ponte';
 module.exports={t:'Metade de Goiás mora em só 9 cidades',sub:'Por que a população se concentra e o que isso muda na nossa vida',desc:'Aula interativa do Professor Lobão sobre a concentração populacional de Goiás, com mapa dos municípios, Região Metropolitana, RIDE, rio Meia Ponte e superquiz de 10 questões.',
 pts:[[-49.25,-16.7],[-47.9,-15.8],[-50.9,-17.8],[-48.5,-14.5]],
+vid:{id:'dD2jDTogP1A',p:'Metade de Goiás mora em só 9 cidades. Enquanto assiste, pense: o que atrai tanta gente para os mesmos lugares?'},
 voto:{q:'Goiás tem 246 municípios. Em quantos mora metade da população?',o:[['Em só 9','Em só 9','city-life'],['Em uns 60','Em uns 60','small-town'],['Em 123, a metade','Em 123','pie-chart']]},
 cap:[['O retrato','Quem mora onde','map'],['O ímã','Goiânia e a metrópole','city-life'],['O vizinho','A força de Brasília','bus-stop'],['A água','O rio Meia Ponte','watering-plants'],['Na prova','Grande, populoso, povoado','exams']],
 s:[
