@@ -1,5 +1,5 @@
 const SH='Sailer e Homner, 2020, metanálise',UN='UNESCO, guia de 2023 sobre IA generativa',UM='ONU News, 2023, sobre o levantamento da UNESCO';
-module.exports={t:'Gamificação e IA na sala de aula',sub:'Uma aula para professores: do conteúdo ao desafio, sem perder o sentido',desc:'Aula interativa do Professor Lobão para professores: o que é gamificação, o que dizem as pesquisas e como criar jogos com inteligência artificial, com checagem e superquiz de 10 questões.',
+module.exports={so:1,t:'Gamificação e IA na sala de aula',sub:'Uma aula para professores: do conteúdo ao desafio, sem perder o sentido',desc:'Aula interativa do Professor Lobão para professores: o que é gamificação, o que dizem as pesquisas e como criar jogos com inteligência artificial, com checagem e superquiz de 10 questões.',
 pts:[[-49,-16.7],[2.3,48.8],[-46,-23],[10,49]],
 voto:{q:'O que mais falta para gamificar a sua aula?',o:[['Tempo para preparar','Tempo','time-management'],['Saber usar a ferramenta','Saber usar','robotics'],['Internet e equipamento','Estrutura','connected-world']]},
 cap:[['O que é','Jogo não é enfeite','game-world'],['O que funciona','O que a pesquisa diz','statistics'],['A IA','Do conteúdo ao desafio','artificial-intelligence'],['Mão na massa','Expedição Biomas','adventure-map'],['Cuidados','Dados, idade e autoria','security-on']],

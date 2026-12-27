@@ -11,4 +11,13 @@ O conteúdo de cada aula e o gerador ficam em `aulas/_molde/` (veja o LEIA.md).
 
 Aulas em HTML feitas a partir dos vídeos ficam em `aulas/<nome>/index.html`, neste repositório, com capa em `img/<nome>.webp`. Quando houver vídeo no canal (youtube.com/@MaisGeo), ponha o código em `video` no `PROJETOS` (e `largo:1` se for deitado): o cartão ganha o botão "Ver o vídeo". A aula também leva o vídeo embutido.
 
+## Fluxo padrão do Mais Geo
+
+Quando ele pedir um vídeo, faça tudo sem esperar novo pedido (skill `noticia-mais-geo`):
+1. Vídeo vertical com o Lobinho, o Velho Rocha e a narradora. Ele não grava, e os avatares dos professores não entram no vídeo.
+2. Legendas para YouTube, Instagram e TikTok, capa, créditos e fontes.
+3. Aula em HTML pelo `aulas/_molde/`, sempre com os avatares dos dois professores, Rocha e Lobão, na aula e na capa.
+4. Publicação aqui (aula e cartão no `PROJETOS`) e no site do Mais Geo (repositório `mais-geo`: bloco em `aulas.js` e `python3 playlists.py`).
+5. Quando ele disser que postou, ache o vídeo no canal e ponha na aula e nos cartões dos dois sites.
+
 Ficam fora do site, a pedido dele: Tríplice Inteligência, Vendas do curso e o repositório `Superprofessor-` (a versão final é `Ia-na-educa-o-`).

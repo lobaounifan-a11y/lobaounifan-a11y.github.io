@@ -31,5 +31,6 @@ for(const id of ids.length?ids:all){delete require.cache[path.resolve('c/'+id+'.
  const jq=JSON.stringify(A.q).replace(/<\//g,'<\\/'),ja=JSON.stringify({...A,q:undefined}).replace(/<\//g,'<\\/');
  let o=h+'\n'+css+'</style></head><body>\n<main id="deck" aria-label="Slides"></main>\n'+chrome.replace(/1 \/ 41/,'1 / '+tot)+'\n<script>{\nconst A='+ja+',KEY="lobao_'+id+'";\n'+P+fs.readFileSync('render.js','utf8')+'const Q='+jq+';\n'+D+G+'\n'+fs.readFileSync('fim.js','utf8')+end;
  for(const[k,v]of Object.entries({LOGO:b64(__dirname+'/logo-novo.webp','image/webp'),AV:b64(M+'/assets/avatar.webp','image/webp'),BU:b64(M+'/assets/avatar-busto.webp','image/webp'),IMG:JSON.stringify(IMG),FOTO:JSON.stringify(F).replace(/<\//g,'<\\/'),LAND:fs.readFileSync(M+'/assets/land.json','utf8')}))o=o.split('@@'+k+'@@').join(v);
+ if(!A.so)o=require('./dois.js')(o);
  fs.mkdirSync('out/'+id,{recursive:true});fs.writeFileSync(`out/${id}/index.html`,o);
  console.log(id,ns+' slides +',A.q.length,'q + fim',Math.round(o.length/1024)+'KB',w.length?'\n  '+w.join('\n  '):'');}
