@@ -3,6 +3,7 @@ module.exports={t:'O rio Paraguai bateu o recorde',sub:'Ele nasce no Brasil. Mas
 pts:[[-57.6,-25.3],[-56.5,-14.6],[-57.6,-19],[-58.6,-27.3],[-58.4,-34.2]],
 voto:{q:'O que uma cidade na beira do rio deve fazer?',o:[['Levantar um muro mais alto','Muro mais alto','building-blocks'],['Devolver espaço para o rio','Espaço para o rio','nature'],['Avisar cedo e retirar as pessoas','Alerta e retirada','weather-notification']]},
 cap:[['A notícia','Um recorde de 43 anos caiu','alert'],['O rio','Leito menor e leito maior','ready-for-waves'],['A pegadinha','De onde veio a água','raining'],['A bacia','Um rio, vários países','connected-world'],['Escolhas','Risco, muro e espaço','both-sides']],
+vid:{id:'61oAOXkNcUI',p:'O Lobinho e o Velho Rocha contam a notícia da cheia. Repare: qual é a pegadinha sobre a origem da água?'},
 s:[
 [{h:'Mais de 51 mil pessoas fora de casa',p:'O rio Paraguai passou a marca histórica de 1983 em Assunção. Os números desta aula vão até 28 de dezembro de 2026.',src:AB,d:'Notícia em andamento: confira os números do dia com a turma.'},
 {k:'br',f:'L',h:'O recorde em Assunção',p:'Altura do rio no porto da capital.',il:'statistic-chart',it:[['1983',97,'9,01 m','b'],['28/12/2026',100,'9,23 m','r']],b:'E as pessoas?',r:'Eram 30 mortes no país, ligadas às chuvas e às inundações, e mais de 51 mil pessoas retiradas de áreas ribeirinhas.',src:AB+' e agências',d:'A diferença parece pequena. No terreno plano, 22 cm alagam muita rua.'},
