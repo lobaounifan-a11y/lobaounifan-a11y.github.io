@@ -3,6 +3,7 @@ module.exports={t:'Cuba sob ataque: de Fidel até hoje',sub:'O bombardeio no por
 pts:[[-82.4,23.1],[-77,38.9],[37.6,55.7],[-81.2,22.2],[-74,40.7]],
 voto:{q:'O que pode evitar uma guerra entre Estados Unidos e Cuba?',o:[['Pressão e ameaça','Pressão','warning'],['Negociação direta','Negociação','handshake-deal'],['Mediação de outros países','Mediação','connected-world']]},
 cap:[['A notícia','O que aconteceu em Havana','newspaper'],['A revolução','Como Fidel chegou ao poder','open-book'],['O governo Fidel','Conquistas e repressão','both-sides'],['Cuba hoje','Luz, economia e população','electricity'],['A lei','Soberania e uso da força','judge']],
+vid:{id:'b9-ucCvhyWg',p:'O Lobinho e o Velho Rocha contam a história por trás do ataque. Repare: o que é fato e o que é alegação?'},
 s:[
 [{h:'Um ataque na madrugada',p:'Em 28 de dezembro de 2026, os Estados Unidos bombardearam alvos no porto de Havana.',src:IM,d:'Atenção: esta aula foi fechada no próprio dia 28. Confira as notícias antes de usar.'},
 {k:'rv',h:'O que aconteceu',ft:'baia',p:'A baía de Havana fica ao lado do centro da capital.',t:'O que os Estados Unidos dizem ter atacado?',b:'Abrir a notícia',r:'O presidente Trump fala em uma instalação militar e um estaleiro ligados a drones e mísseis. Autoridades ouvidas pela CBS falam em quatro armazéns. O ataque começou por volta das 4 da manhã, no horário de Brasília.',src:IM,d:'As duas versões americanas não são iguais. Peça para a turma achar a diferença.'},
