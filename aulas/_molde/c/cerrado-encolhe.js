@@ -3,6 +3,7 @@ module.exports={t:'O Cerrado está sumindo?',sub:'O desmatamento caiu ao menor n
 pts:[[-49.2,-16],[-45.3,-6],[-48.3,-10.2],[-42.8,-8],[-45,-12.1]],
 voto:{q:'Dá para produzir mais sem derrubar mais nada?',o:[['Sim, já existe área aberta de sobra','Sim, dá','agree'],['Só com investimento e tecnologia','Só com tecnologia','growth-chart'],['Não, a lavoura precisa de área nova','Não dá','farm-girl']]},
 cap:[['A notícia','Cair não é parar','statistic-chart'],['O bioma','A floresta de cabeça para baixo','nature'],['A virada','Como o Cerrado virou lavoura','farming'],['A fronteira','Matopiba e Goiás','map'],['Escolhas','Lei, produção e futuro','both-sides']],
+vid:{id:'oOy3l-XBfEQ',p:'O Lobinho e o Velho Rocha contam a notícia do Cerrado. Repare: por que o desmatamento caiu e o bioma ainda encolhe?'},
 s:[
 [{h:'O menor desmatamento já medido. E agora?',p:'De agosto de 2025 a julho de 2026, o Cerrado perdeu 5.517 km² de vegetação nativa.',src:IN,d:'A série do Cerrado começa em 2001. “Já medido” quer dizer desde então.'},
 {k:'br',f:'L',h:'Dois anos lado a lado',p:'Vegetação nativa derrubada, em km².',il:'statistic-chart',it:[['2024/25',100,'7.235','r'],['2025/26',76,'5.517','y']],b:'O que mudou?',r:'A queda foi de 23,8%. O recorde anterior de baixa era o de 2019, com 6.319 km².',src:IN,d:'O “ano” do desmatamento vai de agosto a julho.'},
