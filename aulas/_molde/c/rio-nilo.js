@@ -3,6 +3,7 @@ module.exports={t:'Rio Nilo: quem manda na água?',sub:'Etiópia, Sudão e Egito
 pts:[[35.1,11.2],[31.2,30],[32.5,15.6],[37.4,11.6],[-54.6,-25.4]],
 voto:{q:'Quem deve decidir sobre a água de um rio que passa por vários países?',o:[['Quem está rio acima','Rio acima','map-dark'],['Quem mais depende dele','Quem mais depende','farming'],['Todos os países juntos','Todos juntos','handshake-deal']]},
 cap:[['A notícia','Uma conta de bilhões','newspaper'],['O rio','Do sul para o norte','world'],['A barragem','Energia para uns, medo para outros','electricity'],['A disputa','Acordos e ausências','agreement'],['Saídas','O que Itaipu ensina','handshake-deal']],
+vid:{id:'m0HP-XVt4P8',p:'O Lobinho e o Velho Rocha contam a briga pelo Nilo. Repare: quem está rio acima e quem está rio abaixo?'},
 s:[
 [{h:'Uma conta de mais de US$ 22,5 bilhões',p:'Em dezembro de 2026, a Etiópia disse que o Egito deve pagar por obras de água que não saíram do papel.',src:AJ,d:'Pergunte: dá para cobrar um país por causa de um rio?'},
 {k:'rv',h:'O que a Etiópia alega',p:'A acusação ainda precisa de provas.',il:'newspaper',t:'Por que a Etiópia cobra o Egito?',b:'Abrir a notícia',r:'O ministro da Água, Habtamu Itefa, afirma que o Egito pressionou financiadores internacionais e travou mais de 23 projetos. O estudo que calcula o valor ainda não foi publicado.',src:AJ,d:'Alegar não é provar. O próprio ministro disse que a cobrança depende das provas.'},
