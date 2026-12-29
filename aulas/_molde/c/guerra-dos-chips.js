@@ -3,6 +3,7 @@ module.exports={t:'A guerra dos chips',sub:'Por que Estados Unidos e China briga
 pts:[[-98,39],[104,35],[121,23.8],[5.3,52],[-51.2,-30]],
 voto:{q:'O que o Brasil deveria fazer com os chips?',o:[['Investir pesado para fabricar aqui','Fabricar aqui','factory'],['Comprar pronto e investir em outras áreas','Comprar pronto','container-ship'],['Escolher uma etapa e ser bom nela','Escolher uma etapa','circuit-board']]},
 cap:[['A notícia','Uma lei e duas potências','newspaper'],['O chip','Bilhões de chaves','circuit'],['A cadeia','Uma peça, muitos lugares','connected-world'],['O poder','Quem controla, manda','world'],['O Brasil','E a gente nisso?','factory']],
+vid:{id:'figNv3L1p0U',p:'O Lobinho e o Velho Rocha contam a notícia dos chips. Repare: quem projeta, quem faz a máquina e quem fabrica?'},
 s:[
 [{h:'Uma plaquinha no meio de duas potências',p:'Tem chip no seu celular. E os parentes mais avançados dele viraram assunto de Estado.',d:'Peça que todos segurem o celular. Quantos chips será que tem ali?'},
 {k:'rv',h:'A notícia',ft:'capitol',p:'O que aconteceu em dezembro de 2026.',t:'O que o Congresso dos Estados Unidos aprovou?',b:'Abrir a notícia',r:'Uma lei que aperta o controle sobre a venda de chips avançados de inteligência artificial e de máquinas de fabricar chips para a China. No Senado, passou por consenso. Na Câmara, por 331 a 0.',src:LE,d:'É a Lei de Modernização dos Controles de Exportação de 2026.'},
