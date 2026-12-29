@@ -1,5 +1,6 @@
 const M=JSON.parse(require('fs').readFileSync(__dirname+'/../mapa-brasil.json')),E6='IBGE, Estimativas da População 2026',CE='IBGE, Censo 2022',CA='cálculo com dados do IBGE',RG='IBGE, REGIC 2018';
 module.exports={t:'O Brasil espremido em 15 cidades',sub:'Por que tanta gente vive em tão poucos lugares, e o que isso muda na sua vida',desc:'Aula interativa do Professor Lobão sobre a concentração da população brasileira: urbanização, densidade, rede urbana, metrópoles e cidades médias, com superquiz de 10 questões.',
+vid:{id:'SwhlBN0iKU0',p:'O Lobinho e o Velho Rocha espremem o Brasil em 15 cidades. Repare: qual é a diferença entre populoso e povoado?'},
 pts:[[-46.63,-23.55],[-43.2,-22.9],[-47.9,-15.8],[-38.5,-3.7],[-60,-3.1]],
 voto:{q:'O Brasil tem 5.571 municípios. Em quantos mora 1 em cada 5 brasileiros?',o:[['Em só 15','Em só 15','city-life'],['Em uns 300','Em uns 300','town'],['Em 1.114, um quinto','Em 1.114','pie-chart']]},
 cap:[['O retrato','Quem mora onde','map'],['A mudança','Do campo para a cidade','growth-chart'],['A rede','Quem manda em quem','connected-world'],['O outro lado','A cidade pequena','small-town'],['Na prova','Conceitos que caem','exams']],
