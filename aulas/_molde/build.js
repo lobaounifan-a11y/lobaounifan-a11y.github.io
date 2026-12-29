@@ -1,4 +1,4 @@
-const fs=require('fs'),path=require('path'),M=fs.globSync('/root/.claude/plugins/synced/*/site-aula/skills/site-aula/modelo')[0];
+const fs=require('fs'),path=require('path'),M=fs.globSync(['/root/.claude/skills/synced/*/site-aula/modelo','/root/.claude/plugins/synced/*/site-aula/skills/site-aula/modelo'])[0];
 const src=fs.readFileSync(M+'/src.html','utf8'),L=src.split('\n'),at=(t,f=0)=>{const i=L.findIndex((l,j)=>j>=f&&l.includes(t));if(i<0)throw Error('não achei '+t);return i};
 const seg=(a,b)=>L.slice(a,b).join('\n');
 const rep=(s,a,b)=>{if(!s.includes(a))throw Error('sem trecho: '+a.slice(0,60));return s.replace(a,()=>b)};
