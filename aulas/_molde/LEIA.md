@@ -6,6 +6,6 @@
 - Máquina nova: `bash preparar.sh` baixa as ilustrações e confere se a skill site-aula está instalada.
 - **As aulas de Geografia têm os dois professores, Rocha e Lobão.** O `build.js` põe a dupla sozinho (`dois.js`, `dupla.webp`, `rostos.webp`). Só aula do Professor Lobão sozinho leva `so:1` no começo do conteúdo.
 - Perfil de relevo real: `perfis.js` traz cinco cortes do Brasil (elevação SRTM). Veja o uso em `c/relevo-sul.js`.
-- Para mandar a turma a um jogo antes do quiz: `jogo:{u:'link',h:'título',p:'frase',l:[passos],d:'dica'}` no conteúdo. Exemplo em `c/relevo-centro-sudeste.js`; a imagem é `jogo.webp`.
+- Para mandar a turma a um jogo antes do quiz: `jogo:{u:'link',h:'título',p:'frase',l:[passos],d:'dica'}` no conteúdo. Exemplo em `c/relevo-centro-sudeste.js`; a imagem é `f/<aula>/jogo.webp` ou, se não houver, `jogo.webp`.
 - Capa: inclua a aula na lista `C` do `capas.js`, crie a pasta `capas/` e rode `node capas.js <nome>`; depois grave como `img/<nome>.webp`. Para capa sem a dupla, ponha o nome em `SO`.
 - Não envie as pastas `out/`, `cap/` e `capas/`.
