@@ -26,7 +26,8 @@ for(const id of ids.length?ids:all){delete require.cache[path.resolve('c/'+id+'.
  const mais=A.q.filter(q=>q.L).length;if(mais>5)w.push('certa é a mais longa em '+mais);A.q.forEach(q=>delete q.L);add('celebration',3);
  const IMG={};for(const[n,c]of Object.entries(use)){if(FT[n])continue;const f=SV+n+'.svg';if(!fs.existsSync(f)){w.push('ilustração não existe: '+n);continue}IMG[n]='data:image/svg+xml;base64,'+Buffer.from(fs.readFileSync(f,'utf8').replace(/#6c63ff|currentColor/gi,COR[c])).toString('base64')}
  const F={};for(const[n,d]of Object.entries(FT))F[n]=[b64(`f/${id}/${n}.webp`,'image/webp'),...d];
- let ns=A.s.flat().length+4+(A.vid?1:0),tot=ns+A.q.length+1;
+ if(A.jogo)A.jimg=b64('jogo.webp','image/webp');
+ let ns=A.s.flat().length+4+(A.vid?1:0)+(A.jogo?1:0),tot=ns+A.q.length+1;
  let h=head.replace(/<title>.*<\/title>/,`<title>${A.t} | Professor Lobão</title>`).replace(/<meta name="claude:search"[^>]*>/,`<meta name="description" content="${A.desc}">\n<meta property="og:title" content="${A.t}">\n<meta property="og:description" content="${A.desc}">\n<meta property="og:image" content="https://lobaounifan-a11y.github.io/img/${id}.webp">`);
  const jq=JSON.stringify(A.q).replace(/<\//g,'<\\/'),ja=JSON.stringify({...A,q:undefined}).replace(/<\//g,'<\\/');
  let o=h+'\n'+css+'</style></head><body>\n<main id="deck" aria-label="Slides"></main>\n'+chrome.replace(/1 \/ 41/,'1 / '+tot)+'\n<script>{\nconst A='+ja+',KEY="lobao_'+id+'";\n'+P+fs.readFileSync('render.js','utf8')+'const Q='+jq+';\n'+D+G+'\n'+fs.readFileSync('fim.js','utf8')+end;
