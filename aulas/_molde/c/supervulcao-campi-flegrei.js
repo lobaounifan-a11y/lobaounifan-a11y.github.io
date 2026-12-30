@@ -1,6 +1,7 @@
 const IN='INGV, comunicado de 23 de dezembro de 2026',BO='boletim semanal do Observatório Vesuviano, 29 de dezembro de 2026',FP='Fanpage, 23 de dezembro de 2026',PC='plano nacional para os Campi Flegrei, na imprensa italiana',SR='Scientific Reports, 2022',SC='Science CuE, 24 de dezembro de 2026',GE='Geopop',FZ='Invivo, Fiocruz',WK='Wikipédia em inglês, Monte Nuovo';
 module.exports={t:'O supervulcão que levanta uma cidade',sub:'Campi Flegrei, na Itália: terremotos, bradissismo e placas tectônicas',desc:'Aula interativa do Mais Geo sobre o supervulcão Campi Flegrei, na Itália: os 136 terremotos de dezembro de 2026, o bradissismo, as placas tectônicas e por que o Brasil não tem vulcão ativo, com superquiz de 10 questões.',
 pts:[[14.14,40.83],[-49.2,-16.7],[-56,-6.5],[138.7,35.4],[-72,-40]],
+vid:{id:'OsmZjTrSNWo',p:'O Lobinho e o Velho Rocha explicam o supervulcão. Repare: o que faz o chão de Pozzuoli subir?'},
 voto:{q:'O chão de uma cidade treme e sobe. O que você acha que isso quer dizer?',o:[['O vulcão vai explodir amanhã','Vai explodir','warning'],['É sinal de atenção, sem data marcada','Atenção, sem data','monitor'],['Não quer dizer nada','Não é nada','relaxing-at-home']]},
 cap:[['A notícia','136 terremotos','newspaper'],['O vulcão','Um buraco gigante','light-the-fire'],['O chão','Sobe e desce','houses'],['As placas','Itália e Brasil','world'],['O risco','Viver em alerta','family']],
 s:[
