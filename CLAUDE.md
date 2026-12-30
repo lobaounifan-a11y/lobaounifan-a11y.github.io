@@ -14,7 +14,7 @@ Aulas em HTML feitas a partir dos vídeos ficam em `aulas/<nome>/index.html`, ne
 ## Fluxo padrão do Mais Geo
 
 Quando ele pedir um vídeo, faça tudo sem esperar novo pedido (skill `noticia-mais-geo`):
-1. Vídeo vertical com o Lobinho, o Velho Rocha e a narradora. Ele não grava, e os avatares dos professores não entram no vídeo.
+1. Vídeo vertical com o Lobinho, o Velho Rocha e a narradora. Ele não grava, e os avatares dos professores não entram no vídeo. Todo vídeo sai com a luz do jogo ligada (`luz.js` do modelo): ruído procedural, normal map, roughness, céu HDRI, bloom, reflexo planar, partículas, luz volumétrica, motion blur e color grading.
 2. Legendas para YouTube, Instagram e TikTok, capa, créditos e fontes.
 3. Aula em HTML pelo `aulas/_molde/`, sempre com os avatares dos dois professores, Rocha e Lobão, na aula e na capa.
 4. Publicação aqui (aula e cartão no `PROJETOS`) e no site do Mais Geo (repositório `mais-geo`: bloco em `aulas.js` e `python3 playlists.py`).
