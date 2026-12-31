@@ -1,6 +1,7 @@
 const AB='Agência Brasil, 2026',IE='Agência Internacional de Energia (IEA)',CO='Copernicus, dezembro de 2026, citado pela imprensa',IB='IBGE, IPCA-15 de dezembro de 2026, via Agência Brasil',CX='dados do Comex Stat divulgados pela imprensa',IN='Inmet e Cemaden, 2026';
 module.exports={t:'Retrospectiva 2026: o ano no mapa',sub:'Cinco lugares, cinco fatos e um mundo ligado',desc:'Aula interativa dos professores Rocha e Lobão com a retrospectiva de 2026: Venezuela, Estreito de Ormuz, El Niño, Minaçu e o preço da comida, com superquiz de 10 questões.',
 pts:[[-66,8],[56,26.5],[-120,0],[-48.2,-13.5],[-157.4,1.9]],
+vid:{id:'QsvVCXKP6lE',p:'O Lobinho e o Velho Rocha passam por cinco paradas de 2026. Repare: o que liga uma parada à outra?'},
 voto:{q:'Qual fato de 2026 mais mexeu com a sua vida?',o:[['A guerra e o petróleo','Guerra e petróleo','container-ship'],['O El Niño e o calor','El Niño e calor','sunny-day'],['O preço da comida','Preço da comida','groceries']]},
 cap:[['Venezuela','Poder e placas','adventure-map'],['Ormuz','A porta do petróleo','container-ship'],['Pacífico','O mar que esquentou','sunlight'],['Brasil','De Minaçu ao prato','farming'],['Tudo ligado','Globalização na prática','connected-world']],
 s:[
