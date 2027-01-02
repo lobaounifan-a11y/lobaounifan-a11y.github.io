@@ -1,6 +1,7 @@
 const MS='Milton Santos, A Natureza do Espaço, 1996',IB='IBGE, PNAD Contínua TIC 2025',UI='UIT, 2025',ST='Vosoughi, Roy e Aral, revista Science, 2018',QI='Quote Investigator',JO='Jornal Opção, 1º/1/2027';
 module.exports={t:'Por que a mentira corre na rede?',sub:'O caminho de um boato, do celular ao fundo do mar',desc:'Aula interativa dos professores Rocha e Lobão sobre boatos e redes: meio técnico-científico-informacional, fixos e fluxos, cabos submarinos, acesso à internet e checagem, com superquiz de 10 questões.',
 pts:[[-49.25,-16.68],[-38.5,-3.7],[-9.1,38.7],[-74,40.7],[-0.1,51.5]],
+vid:{id:'TKVVu93GcXQ',p:'O Lobinho quase repassa o boato, e o Velho Rocha segura. Repare: quais são as três perguntas para checar uma notícia?'},
 voto:{q:'Chegou uma notícia urgente no grupo. O que você faz primeiro?',o:[['Repasso logo, para avisar todo mundo','Repasso logo','message-sent'],['Pergunto no grupo se é verdade','Pergunto no grupo','group-chat'],['Procuro a notícia em outro lugar','Procuro fora do grupo','searching']]},
 cap:[['O boato','Uma noite de janeiro','newspaper'],['A rede','O espaço conectado','connected-world'],['Os caminhos','Cabo, antena e satélite','data-transfer'],['A mentira','Por que ela chega antes','fast'],['A checagem','Fonte ou eco?','verify-data']],
 s:[
